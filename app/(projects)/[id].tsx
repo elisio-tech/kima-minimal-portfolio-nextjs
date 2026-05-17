@@ -1,5 +1,6 @@
 import React from "react";
 
 export default function Projects() {
-  return <div>Product ID</div>;
+  const id = 1; 
+  return <div>Product ID: {id}</div>;
 }

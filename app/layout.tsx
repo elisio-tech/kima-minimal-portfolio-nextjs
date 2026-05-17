@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import "./globals.css";
+import Sidebar from "@/components/Sidebar";
 
 export const metadata: Metadata = {
   title: "Kima — Minimal Portfolio",
@@ -24,6 +25,7 @@ export default function RootLayout({
       <body
         className={`${manrope.className}  min-h-full flex flex-col  transition-all ease-in`}
       >
+        <Sidebar />
         {children}
       </body>
     </html>
