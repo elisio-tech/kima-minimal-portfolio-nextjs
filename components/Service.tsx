@@ -1,18 +1,23 @@
+import { services } from "@/data/data";
 import React from "react";
 
 export default function Service() {
   return (
-    <div>
-      <div>
-        <h1>Services.</h1>
-        <div>
-          {services.map((service) => (
-            <div key={service.title}>
-              <ul>
+    <div className="mx-4 mt-18">
+      <div >
+        <h1 className="mb-6">Services.</h1>
+        <div className="text-sm">
+          {services.map((service, i) => (
+            <div key={i}>
+              <div className="flex gap-x-2 mb-2">
+                <span>{i + 1}.</span>
+                <h1 className="text-md font-medium">{service.title}</h1>
+              </div>
+              <ul className="mb-4">
                 {service.items.map((item) => (
-                  <div key={item}>
-                    <div />
-                    <li>{item}</li>
+                  <div key={item} className=" flex items-center gap-x-2 ml-6">
+                    <div className="w-1 h-1 bg-gray-500 rounded-full" />
+                    <li className="text-gray-600 text-sm">{item}</li>
                   </div>
                 ))}
               </ul>
