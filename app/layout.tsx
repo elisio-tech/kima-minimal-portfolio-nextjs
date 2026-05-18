@@ -14,7 +14,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className="h-full antialiased scroll-smooth scroll-red-400 bg-zinc-50"
+    >
       <head>
         <link
           href="https://api.fontshare.com/v2/css?f[]=switzer@100,200,300,400,500,600,800&display=swap"
@@ -22,7 +25,7 @@ export default function RootLayout({
         />
       </head>
 
-      <body>
+      <body className="transition-all ease-in">
         <Header />
         {children}
       </body>
