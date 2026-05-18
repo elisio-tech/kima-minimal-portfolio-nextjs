@@ -29,3 +29,23 @@ export const services = [
     ],
   },
 ];
+
+export const links = {
+  email: "hello@kimadavidson.com",
+  phone: "(123) 456-7890",
+
+  social: [
+    {
+      name: "Twitter",
+      link: "https://twitter.com",
+    },
+    {
+      name: "LinkedIn",
+      link: "https://linkedin.com",
+    },
+    {
+      name: "Instagram",
+      link: "https://instagram.com",
+    },
+  ],
+};
