@@ -1,9 +1,10 @@
+import Hero from "@/components/Hero";
 import React from "react";
 
 export default function page() {
   return (
     <main className="">
-      <h1 className="font-medium">Get in touch</h1>
+      <Hero />
     </main>
   );
 }

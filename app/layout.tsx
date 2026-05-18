@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { switzer } from "@/fonts/fonts";
+
 import Header from "@/components/Header";
 
 export const metadata: Metadata = {
@@ -14,13 +14,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="pt-br"
-      className="h-full antialiased scroll-smooth scroll-red-400 bg-white"
-    >
-      <body
-        className={`${switzer.variable}  min-h-full transition-all ease-in`}
-      >
+    <html lang="en">
+      <head>
+        <link
+          href="https://api.fontshare.com/v2/css?f[]=switzer@100,200,300,400,500,600,800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+
+      <body>
         <Header />
         {children}
       </body>
