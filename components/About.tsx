@@ -1,24 +1,8 @@
+import { experience } from "@/data/data";
 import React from "react";
 
 export default function About() {
-  const experience = [
-    {
-      status: "11+",
-      name: "Years of experience",
-    },
-    {
-      status: "60+",
-      name: "Clients worldwide",
-    },
-    {
-      status: "70+",
-      name: "Projects delivered",
-    },
-    {
-      status: "97%",
-      name: "Client satisfaction rate",
-    },
-  ];
+
   return (
     <div className="mx-4 mt-18">
       <div className="border-b border-gray-100 pb-14">

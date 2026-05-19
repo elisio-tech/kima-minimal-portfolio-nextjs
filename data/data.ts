@@ -49,3 +49,22 @@ export const links = {
     },
   ],
 };
+
+export const experience = [
+  {
+    status: "11+",
+    name: "Years of experience",
+  },
+  {
+    status: "60+",
+    name: "Clients worldwide",
+  },
+  {
+    status: "70+",
+    name: "Projects delivered",
+  },
+  {
+    status: "97%",
+    name: "Client satisfaction rate",
+  },
+];
