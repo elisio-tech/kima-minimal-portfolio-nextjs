@@ -102,28 +102,64 @@ export const jobs = [
 
 export const stacks = [
   {
-    name: "Framer",
-    text: "Web design",
-    img: "/icons/figma.svg",
+    name: "Next.js",
+    category: "Frontend",
+    icon: "/icons/nextjs.svg",
   },
   {
-    name: "Figma",
-    text: "General Design Tool",
-    img: "/icons/photoshop.svg",
+    name: "React Native",
+    category: "Frontend",
+    icon: "/icons/react.svg",
   },
   {
-    name: "Photoshop",
-    text: "Image editing",
-    img: "/icons/ilustrator.svg",
+    name: "TypeScript",
+    category: "Language",
+    icon: "/icons/typescript.svg",
   },
   {
-    name: "Illustrator",
-    text: "Graphic design",
-    img: "/icons/spline.svg",
+    name: "Tailwind CSS",
+    category: "Styling",
+    icon: "/icons/tailwindcss.svg",
+  },
+
+  {
+    name: "Firebase",
+    category: "Backend",
+    icon: "/icons/firebase.svg",
   },
   {
-    name: "Spline",
-    text: "3D design",
-    img: "/icons/framer.svg",
+    name: "PostgreSQL",
+    category: "Database",
+    icon: "/icons/postgres.svg",
+  },
+  {
+    name: "Laravel",
+    category: "Backend",
+    icon: "/icons/laravel.svg",
+  },
+  {
+    name: "Golang",
+    category: "Backend",
+    icon: "/icons/golang.svg",
+  },
+  {
+    name: "Redis",
+    category: "Database",
+    icon: "/icons/redis.svg",
+  },
+  {
+    name: "Docker",
+    category: "DevOps",
+    icon: "/icons/docker.svg",
+  },
+    {
+    name: "Postman",
+    category: "Tools",
+    icon: "/icons/postman.svg",
+  },
+  {
+    name: "GitHub",
+    category: "Tools",
+    icon: "/icons/github.svg",
   },
 ];
