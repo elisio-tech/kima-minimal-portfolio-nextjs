@@ -3,7 +3,7 @@ import React from "react";
 
 export default function Service() {
   return (
-    <div className="mx-4 mt-18 border-b border-gray-100 pb-14">
+    <div className="mx-4 mt-18 border-b border-gray-300 pb-14">
       <div >
         <h1 className="mb-6">Services.</h1>
         <div className="text-sm">

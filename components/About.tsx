@@ -5,7 +5,7 @@ export default function About() {
 
   return (
     <div className="mx-4 mt-18">
-      <div className="border-b border-gray-100 pb-14">
+      <div className="border-b border-gray-300 pb-14">
         <h1 className="mb-4">About me.</h1>
         <p className="text-gray-400 max-w-sm mb-8">
           I’m Kima Davidson, a digital designer based in New York with over 11

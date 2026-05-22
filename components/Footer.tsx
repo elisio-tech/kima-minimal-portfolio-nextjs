@@ -5,7 +5,7 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <footer id="footer" className=" text-black mx-4 mt-18 border-b border-gray-100 pb-14">
+    <footer id="footer" className=" text-black mx-4 mt-18 border-b border-gray-300 pb-14">
       <h1 className="mb-4">Reach out.</h1>
       <p className="text-sm text-gray-500 mb-6">
         Let’s work together to bring your ideas to life.
@@ -28,9 +28,9 @@ export default function Footer() {
             <span>© 2025 All rights reserved</span>
           </div>
 
-          <Link href="#home" className="w-7 h-7 rounded-full cursor-pointer bg-zinc-300 grid place-content-center">
+          <a href="#home" className="w-7 h-7 rounded-full cursor-pointer bg-zinc-300 grid place-content-center">
             <Image  width={18} height={18} alt="arrow" src={"icons/arrow-up.svg"}/>
-          </Link>
+          </a>
         </div>
       </div>
     </footer>

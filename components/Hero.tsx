@@ -3,7 +3,7 @@ import React from "react";
 
 export default function Hero() {
   return (
-    <div  id="home" className="mx-4 mt-24 border-b border-zinc-100 pb-14">
+    <div  id="home" className="mx-4 mt-24 border-b border-zinc-200 pb-14">
       <div className="flex gap-x-4 ">
         <div className="w-13 h-13 cursor-pointer bg-gray-100 rounded-sm" />
         <div className="">
@@ -26,7 +26,7 @@ export default function Hero() {
           <span className="text-xs text-gray-600">Available for work.</span>
         </div>
 
-        <Link href="#footer" className=" bg-black font-medium text-white text-sm py-2.5 px-4 rounded-[7rem]">Get in touch</Link>
+        <a href="#footer" className=" bg-black font-medium text-white text-sm py-2.5 px-4 rounded-[7rem]">Get in touch</a>
       </div>
     </div>
   );

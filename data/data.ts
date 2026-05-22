@@ -68,3 +68,62 @@ export const experience = [
     name: "Client satisfaction rate",
   },
 ];
+
+export const jobs = [
+  {
+    role: "Senior Digital Designer",
+    company: "Freelance",
+    period: "2019 - Present",
+    description:
+      "Working with startups, agencies, and brands to design digital experiences that balance aesthetics and usability.",
+  },
+  {
+    role: "Digital Designer",
+    company: "Creative Studio",
+    period: "2015 — 2019",
+    description:
+      "Designed modern websites and brand visuals, collaborating with developers and creatives to deliver cohesive digital experiences across multiple platforms.",
+  },
+  {
+    role: "Graphic Designer",
+    company: "Media Agency",
+    period: "2012 — 2015",
+    description:
+      "Produced motion graphics, animations, and edited video content for marketing campaigns, social media, and promotional projects.",
+  },
+  {
+    role: "Junior Web Designer",
+    company: "Design Agency",
+    period: "2010 — 2012",
+    description:
+      "Supported website design projects, created visual assets, and assisted in building responsive layouts while developing a strong foundation in digital design.",
+  },
+];
+
+export const stacks = [
+  {
+    name: "Framer",
+    text: "Web design",
+    img: "/icons/figma.svg",
+  },
+  {
+    name: "Figma",
+    text: "General Design Tool",
+    img: "/icons/photoshop.svg",
+  },
+  {
+    name: "Photoshop",
+    text: "Image editing",
+    img: "/icons/ilustrator.svg",
+  },
+  {
+    name: "Illustrator",
+    text: "Graphic design",
+    img: "/icons/spline.svg",
+  },
+  {
+    name: "Spline",
+    text: "3D design",
+    img: "/icons/framer.svg",
+  },
+];
