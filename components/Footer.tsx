@@ -5,16 +5,16 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <footer id="footer" className=" text-black mx-4 mt-18 border-b border-gray-300 pb-14">
+    <footer id="footer" className=" text-black mx-4 mt-18 border-b border-zinc-300 pb-14">
       <h1 className="mb-4">Reach out.</h1>
-      <p className="text-sm text-gray-500 mb-6">
+      <p className="text-sm text-zinc-500 mb-6">
         Let’s work together to bring your ideas to life.
       </p>
 
       <div className="text-sm">
         <h1 className="cursor-pointer underline">{links.email}</h1>
         <h2 className="pt-2 cursor-pointer underline">{links.phone}</h2>
-        <div className="flex gap-x-4 pt-4  underline border-b border-gray-100 pb-14">
+        <div className="flex gap-x-4 pt-4  underline border-b border-zinc-100 pb-14">
           {links.social.map((social) => (
             <Link className="cursor-pointer" key={social.name} href={social.link}>
               {social.name}
@@ -22,7 +22,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="flex justify-between mt-4 text-xs text-gray-600">
+        <div className="flex justify-between mt-4 text-xs text-zinc-600">
           <div className="flex flex-col gap-2">
             <p>Designed in Framer By Thaer</p>
             <span>© 2025 All rights reserved</span>

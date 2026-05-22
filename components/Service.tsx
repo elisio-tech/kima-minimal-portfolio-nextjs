@@ -3,7 +3,7 @@ import React from "react";
 
 export default function Service() {
   return (
-    <div className="mx-4 mt-18 border-b border-gray-300 pb-14">
+    <div className="mx-4 mt-18 border-b border-zinc-300 pb-18">
       <div >
         <h1 className="mb-6">Services.</h1>
         <div className="text-sm">
@@ -16,8 +16,8 @@ export default function Service() {
               <ul className="mb-4">
                 {service.items.map((item) => (
                   <div key={item} className=" flex items-center gap-x-2 ml-6">
-                    <div className="w-1 h-1 bg-gray-500 rounded-full" />
-                    <li className="text-gray-600 text-sm">{item}</li>
+                    <div className="w-1 h-1 bg-zinc-500 rounded-full" />
+                    <li className="text-zinc-600 text-sm">{item}</li>
                   </div>
                 ))}
               </ul>
